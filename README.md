@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm MDJ 👋
+### My Developer Journey
 
-<!--
-**mdjofficial2027/mdjofficial2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Beginner → Full-Stack Developer  
+🚀 Started in 2027 | Building in public  
+📈 Documenting everything I learn, build, and break
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Currently Learning
+- HTML
+- CSS
+- Mobile responsive
+
+### 📂 What You'll Find Here
+- **Projects** - Things I build while learning
+- **Practice** - Exercises and experiments
+- **Progress** - My journey, step by step
+
+### 🎯 My Goal
+To become a skilled Full-Stack Developer by learning consistently, building real projects, and sharing my progress publicly.
+
+---
+
+### 🌐 Follow My Journey
+- YouTube: https://www.youtube.com/@MDJ-Codelife
+- TikTok: @mdjofficial2027
+- X: @mdjofficial2027
+
+**Learning. Building. Growing.** 🚀
